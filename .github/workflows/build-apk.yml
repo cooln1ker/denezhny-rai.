@@ -28,9 +28,10 @@ jobs:
 
       - name: Install dependencies and prepare Android
         working-directory: source/denezhny-rai-android
+
         run: |
           npm install
-          npm install -D typescript
+          rm -f capacitor.config.ts
           npx cap add android
           npx cap sync android
 
