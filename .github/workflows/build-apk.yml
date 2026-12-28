@@ -30,6 +30,7 @@ jobs:
         working-directory: source/denezhny-rai-android
         run: |
           npm install
+          npm install -D typescript
           npx cap add android
           npx cap sync android
 
